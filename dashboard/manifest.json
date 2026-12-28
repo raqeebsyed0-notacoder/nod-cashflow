@@ -1,0 +1,13 @@
+{
+  "name": "nod-cashflow",
+  "label": "Nod & CashFlow",
+  "description": "Decision board plus answer action: decisions, ideas, questions and one-liner for Nod and CashFlow Brainstorm.",
+  "icon": "Bulb",
+  "version": "0.1.0",
+  "tab": {
+    "path": "/nod-cashflow",
+    "position": "after:skills"
+  },
+  "entry": "desktop/plugin.js",
+  "api": "dashboard/plugin_api.py"
+}

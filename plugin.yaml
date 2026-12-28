@@ -1,0 +1,9 @@
+name: nod-cashflow
+version: 0.1.0
+description: "Nod and CashFlow Brainstorm Space: decision board views plus a profile-gated local answer action with audit rows."
+author: "Raqeeb Syed Hussain (Euphoria)"
+allowed_profiles: [default]
+provides_tools:
+  - answer_question
+provides_hooks: []
+requires_hermes: ">=0.21"
